@@ -1,0 +1,9 @@
+/IN3063_Coursework/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+.env
+venv/
+.venv/
